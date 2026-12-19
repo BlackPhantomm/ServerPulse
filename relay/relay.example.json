@@ -1,0 +1,1 @@
+{"destination":"fluxer","discord_webhook":"","fluxer_webhook":"PASTE_YOUR_FLUXER_WEBHOOK_URL_HERE","offline_after_seconds":120,"peak_alerts":true,"poll_seconds":10,"post_interval_minutes":30,"store_path":"../serverpulse/store.json","username":"ServerPulse"}

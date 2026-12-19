@@ -1,0 +1,4 @@
+description = "ServerPulse by BlckPhantom - live player count, peaks and announcements for Discord/Fluxer"
+version = "1.0.0"
+server_scripts = ["config.luau", "server.luau"]
+client_scripts = ["client.luau"]

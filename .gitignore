@@ -1,0 +1,14 @@
+# Server data written by ServerPulse at runtime — never commit.
+store.json
+**/store.json
+
+# Relay config holds webhook URLs (secrets) and its state file
+relay/relay.json
+relay/relay-state.json
+
+# Packaged downloads
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
