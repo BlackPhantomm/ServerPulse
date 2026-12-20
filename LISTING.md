@@ -33,7 +33,7 @@ Online: Mia, Dre, Zach, +39 more
 
 **Install:** drop the `serverpulse` folder in `resources/`, `refresh`, `start serverpulse`, then run the small relay next to your server with your webhook URL. FasterMP scripts can't reach the web, so the relay does the posting — Discord and Fluxer both work.
 
-**Honest status:** v1.0.0, tested against a simulated FasterMP API and a local webhook capture. I don't have a PC to live-test it myself. If anything errors, screenshot the console or F9 and I'll fix all the errors fast.
+**Honest status:** v1.0.0, tested against a simulated FasterMP API and a local webhook capture, and run on a real FasterMP build 197 server. I don't have a PC to live-test it myself. If anything errors, screenshot the console or F9 and I'll fix all the errors fast.
 
 Once it's proven live, it goes public free under MIT. Testers get it first and get credited in the README. Reply here or DM me.
 ```

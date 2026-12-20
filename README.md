@@ -83,9 +83,12 @@ call("serverpulse", "status")        --> full status table
 ## Testing status
 
 v1.0.0. Syntax- and logic-tested against a simulated FasterMP API
-and a local webhook capture; looking for the first live-server
-testers. If anything errors, screenshot the server console or F9
-with the command you ran and it will get fixed fast.
+and a local webhook capture. Checked on a real FasterMP build 197
+server: loads, every command, peaks and joins with test bots,
+restart and saving all work, and the relay posted the live status.
+Looking for the first live-server testers. If anything errors,
+screenshot the server console or F9 with the command you ran and it
+will get fixed fast.
 
 ## Runner notes
 
